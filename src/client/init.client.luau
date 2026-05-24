@@ -1,5 +1,4 @@
 -- listens for R and tells the server (can't read keys on server)
-
 local UserInputService = game:GetService("UserInputService")
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 
